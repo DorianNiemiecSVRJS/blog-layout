@@ -1,0 +1,148 @@
+html, body {
+  font-family: system-ui, Ubuntu, "Segoe UI", Tahoma, Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  width: 100%;
+  max-width: 1280px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.header {
+  background-color: blue;
+  color: white;
+  font-size: 1.15em;
+  padding: 0.5em;
+}
+
+.header-name {
+  font-size: 1.5em;
+  font-weight: bold;
+  color: white;
+  text-decoration: none;
+}
+
+.header nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+
+.header-name,
+.header nav,
+.header nav ul,
+.header nav ul li {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+.header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+.header nav ul li a {
+    padding: 0.35em;
+}
+
+.header nav {
+    margin-left: 0.5em;
+}
+
+main {
+  padding: 0.575em;
+  box-sizing: border-box;
+}
+
+main img {
+  max-width: 100%;
+  height: auto;
+}
+
+article.blog-post {
+  padding: 0.5em;
+}
+
+.blog-post-grid {
+  overflow: hidden;
+}
+
+.blog-post-grid .blog-post {
+  float: left;
+  width: 33.3333%;
+  box-sizing: border-box;
+}
+
+.blog-post-grid .blog-post:nth-child(3n+1) {
+  clear: both;
+}
+
+.blog-post-grid .blog-post .blog-post-content {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+.blog-post-grid .blog-post .blog-post-content h2 {
+  margin-bottom: 0.5em;
+}
+
+.footer {
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-size: 1.2em;
+  padding: 0.5em;
+}
+
+.blog-container {
+  max-width: 1024px;
+  box-sizing: border-box;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+}
+
+.published {
+  display: block;
+  font-size: 0.9em;
+  color: gray;
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+
+.blog-post-grid .blog-post .blog-post-content .published {
+  margin-top: 0.5em;
+  margin-bottom: 0.5em;
+}
+
+@media screen and (max-width: 1024px) {
+  .blog-post-grid .blog-post:nth-child(3n+1) {
+    clear: none;
+  }
+
+  .blog-post-grid .blog-post:nth-child(2n+1) {
+    clear: both;
+  }
+
+  .blog-post-grid .blog-post {
+    width: 50%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+    .blog-post-grid .blog-post:nth-child(2n+1) {
+      clear: none;
+    }
+
+    .blog-post-grid .blog-post {
+      width: 100%;
+      clear: none;
+    }
+
+    .header {
+        font-size: 1em;
+    }
+}
